@@ -1,7 +1,21 @@
-def func(a,b=2,c=00,*hello,**there):
-    print(hello)
-    print(there)
-    return a+b+c
+string=  input("What is your input: ")
+string+= " "
+first= None
+second=None
+count=1
+ans=""
 
-func(312,435,5,46,45,7,34,2,3,5,346,y=4e32,h=42,p=62)
+for i in range(len(string)):
+    first = string[i]
+    if not(i+1>len(string)-1):
+        second = string[i+1]
+    else:
+        second = string[i]
+    if first==second:
+        count+=1
+    else:
+        first=string[i+1]
+        ans+= f"{string[i]}{count}"
+        count=1
+print(ans)
 

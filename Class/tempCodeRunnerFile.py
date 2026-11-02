@@ -1,1 +1,2 @@
-print(mul(sub(add(a,b),c),d))
+    # if i+1>len(string)-1:
+    #     continue

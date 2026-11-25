@@ -46,7 +46,12 @@ match {var}:
 - we use * when we want that after that the parameters used should only be keyword parameters. 
 - 
 
+# Recursion
 
+- it is mainly used to make a big promblem into smaller parts that makes it easy to solve
+- for recursion it should have a base case which tells the function when to stop
+- then other should be recursion case which make the loop for it.
+- 
 
 
 
